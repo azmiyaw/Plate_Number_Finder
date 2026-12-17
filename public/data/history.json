@@ -1,0 +1,38 @@
+[
+ {
+  "at": "2026-12-17T15:15:00+08:00",
+  "numbers": {
+   "Johor": "JK6884J",
+   "Kedah": "KGK4257",
+   "Langkawi": "KV1105F",
+   "Kelantan": "DFT7327",
+   "Kuala Lumpur": "VSD6449",
+   "Melaka": "MEJ5231",
+   "Negeri Sembilan": "NEN1071",
+   "Pahang": "CFJ6897",
+   "Perak": "APN7641",
+   "Perlis": "RBG430",
+   "Pulau Pinang": "PSJ3371",
+   "Selangor": "BSV9273",
+   "Terengganu": "TDJ9402",
+   "Putrajaya": "FH9999",
+   "Kuching": "QAB2815Q",
+   "Sibu": "QEA4071",
+   "Miri": "QM5484V",
+   "Sri Aman": "QBJ2871",
+   "Sarikei": "QF3502",
+   "Bintulu": "QDF8356",
+   "Limbang": "QLG6394",
+   "Kota Samarahan": "QCX3647",
+   "Kapit": "QPE2687",
+   "Kota Kinabalu": "SJV7289",
+   "Sandakan": "SMY2034",
+   "Kudat": "SK8479H",
+   "Tawau": "SWT4432",
+   "Beaufort": "SB5570L",
+   "Keningau": "SU6812R",
+   "Lahad Datu": "SPB2270",
+   "Labuan": "LH7519"
+  }
+ }
+]
